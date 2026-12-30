@@ -14,7 +14,8 @@ public class ClockTask {
 
 	public static void main(String[] args) throws InterruptedException {
 
-		
+		//  hi this is comment
+		// Testing GitHub commit from Eclipse
 		WebDriver driver = new ChromeDriver();
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		driver.manage().window().maximize();
