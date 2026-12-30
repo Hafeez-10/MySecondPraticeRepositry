@@ -14,6 +14,7 @@ public class ClockTask {
 
 	public static void main(String[] args) throws InterruptedException {
 
+		
 		WebDriver driver = new ChromeDriver();
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		driver.manage().window().maximize();
@@ -27,6 +28,7 @@ public class ClockTask {
 
 		wait.until(ExpectedConditions.elementToBeClickable(hour));
 
+		
 		Actions act = new Actions(driver);
 
 		act.moveToElement(hour).click().pause(Duration.ofSeconds(2)).perform();
@@ -44,6 +46,9 @@ public class ClockTask {
 		String input = driver.findElement(By.xpath("//input[@placeholder='hh:mm aa']")).getAttribute("value");
 
 		System.out.println(input);
+		
+		
+		
 
 		driver.quit();
 	}
